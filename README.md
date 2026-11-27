@@ -1,4 +1,7 @@
 # Bento Marquee
+> **Live Demo:** View Bento Marquee: (https://nextjs-bento-marquee.vercel.app)
+>
+> Built as a clean 3-column vertical marquee UI showcase in Next.js and TypeScript with bi-directional motion, hover pause interactions, and seamless loop transitions. Feel free to explore the live preview, inspect the code, or adapt any part of it for your own UI experiments.
 
 A 3-column vertical marquee component built for Next.js 15, React 19, TypeScript, and Tailwind CSS v4. Features uniform cards, smooth CSS keyframe movement, and zero loop stutter.
 
